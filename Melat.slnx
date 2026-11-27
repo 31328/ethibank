@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Melat/Melat.vcxproj" Id="f1dd1183-f94d-4405-9f5b-f60287278ecd" />
+</Solution>
